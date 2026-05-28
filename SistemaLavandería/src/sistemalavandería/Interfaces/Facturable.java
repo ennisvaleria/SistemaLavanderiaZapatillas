@@ -9,5 +9,7 @@ package sistemalavandería.Interfaces;
  * @author valer
  */
 public interface Facturable {
-    
+    String generarComprobante();
+    double calcularTotal();
+
 }

@@ -19,7 +19,7 @@ public class Juridico extends Cliente{
         this.razonSocial = razonSocial;
     }
     
-    public String getRuc()
+    public String getRUC()
     {
         return this.ruc;
     }
