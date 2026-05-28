@@ -72,7 +72,7 @@ public class Producto {
         }
     }
     
-    public void aumentarStock(int cantidad)
+    /*public void aumentarStock(int cantidad)
     {
         if(cantidad<=0)
         {
@@ -84,7 +84,7 @@ public class Producto {
             this.stock += cantidad;
         }
     }
-    
+    */
     public String mostrarDatos()
     {
         StringBuilder sb = new StringBuilder();
