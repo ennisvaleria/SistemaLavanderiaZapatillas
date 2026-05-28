@@ -115,7 +115,7 @@ public class SistemaLavandería {
         System.out.print("Ingrese el DNI: "); 
         String dni = sc.nextLine();
 
-        Natural n = new Natural(0, nombre, direccion, correo, telefono, dni, apellido);
+        Natural n = new Natural(gc.getContadorId(), nombre, direccion, correo, telefono, dni, apellido);
         
         if (gc.registrarCliente(n)) {
         System.out.println("Cliente registrado correctamente");
@@ -142,7 +142,7 @@ public class SistemaLavandería {
         System.out.print("Ingrse la Razon Social: "); 
         String razonSocial = sc.nextLine();
 
-        Juridico j = new Juridico(0, nombre, direccion, correo, telefono, ruc, razonSocial);
+        Juridico j = new Juridico(gc.getContadorId(), nombre, direccion, correo, telefono, ruc, razonSocial);
         if (gc.registrarCliente(j)) 
         {
             System.out.println("Cliente registrado correctamente");

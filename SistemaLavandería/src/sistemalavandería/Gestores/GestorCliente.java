@@ -41,6 +41,10 @@ public class GestorCliente {
         }
         return false;
     }
+    public int getContadorId()
+    {
+        return this.contadorId;
+    }
 
     public boolean duplicadoDNI(String dni) {
         for (Cliente c : listaClientes) {
