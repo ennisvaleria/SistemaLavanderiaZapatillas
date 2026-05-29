@@ -54,7 +54,7 @@ public class Venta {
         return this.idVenta;
     }
     
-    public Cliente getCliente()
+    public Cliente getCliente() 
     {
         return this.cliente;
     }
